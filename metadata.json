@@ -1,0 +1,6 @@
+{
+  "name": "Plant Doctor",
+  "description": "Upload plant photos to instantly diagnose diseases, check health, and get treatment, prevention tips, and care guides.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
